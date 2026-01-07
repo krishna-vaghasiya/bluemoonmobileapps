@@ -1,0 +1,153 @@
+* {
+  background-color: rgba(28, 28, 28, 1);
+  position: relative;
+}
+.titlelogo {
+  color: rgba(255, 255, 255, 1);
+  font-size: 32px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+.button {
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  border: 2px solid #ffffff;
+  border-radius: 40px;
+  padding: 10px 15px;
+}
+.button:hover {
+  color: black;
+  background-color: #ffffff;
+}
+.background1 {
+  padding: 8% 0px;
+}
+.section1h1 {
+  text-align: center;
+  color: rgba(255, 255, 255, 1);
+  font-size: 75px;
+}
+a {
+  text-decoration: none;
+}
+.foreground{
+  text-align: center;
+}
+.section1p {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 20px;
+  font-family: "Poppins", sans-serif;
+}
+span {
+  color: rgba(139, 139, 143, 1);
+  font-size: 75px;
+  font-family: "Poppins", sans-serif;
+}
+.icon1 {
+  border: 2px dashed rgba(139, 139, 143, 1);
+  background-color: rgb(44, 42, 42);
+  padding: 25px;
+  border-radius: 30px;
+}
+.icon2 {
+  border: 2px dashed rgba(139, 139, 143, 1);
+  background-color: rgb(44, 42, 42);
+  padding: 25px;
+  border-radius: 30px;
+}
+.icon3 {
+  border: 2px dashed rgba(139, 139, 143, 1);
+  background-color: rgb(44, 42, 42);
+  padding: 25px;
+  border-radius: 30px;
+}
+.background2 {
+  padding: 8% 0px;
+}
+.section2h1 {
+  font-size: 50px;
+  color: rgba(255, 255, 255, 1);
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 25px;
+}
+.secend {
+  color: rgba(139, 139, 143, 1);
+  font-family: "Poppins", sans-serif;
+  font-size: 50px;
+}
+.sectionp {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 24px;
+  font-family: "Poppins", sans-serif;
+}
+.secondiimage {
+  margin-bottom: 25px;
+}
+.background3 {
+  padding: 8% 0px;
+}
+.item {
+  text-align: center;
+}
+.itemtext {
+  color: rgba(255, 255, 255, 1);
+  font-size: 69px;
+  font-family: "Poppins", sans-serif;
+}
+.text {
+  color: rgba(139, 139, 143, 1);
+  font-size: 80px;
+  font-family: "Poppins", sans-serif;
+}
+.textsection {
+  margin: 19% 0px;
+}
+.footerbutton {
+  display: flex;
+  justify-content: center;
+}
+.buttonfooter {
+  background-color: rgba(28, 28, 28, 1);
+  border: 1px solid white;
+  display: flex;
+  padding: 6px 15px;
+  color: rgba(255, 255, 255, 1);
+  font-size: 17px;
+  font-weight: bold;
+}
+.buttonfooter:hover {
+  color: #ffffff;
+}
+.icon {
+  margin-top: 10px;
+  margin-right: 8px;
+}
+.footer {
+  display: flex;
+  justify-content: center;
+}
+.textfooter {
+  text-align: center;
+}
+.section5h1 {
+  color: rgba(255, 255, 255, 1);
+  font-family: "Poppins", sans-serif;
+  font-size: 100px;
+  margin: 25px 0px;
+}
+.section5p {
+  color: rgba(255, 255, 255, 1);
+  font-family: "Poppins", sans-serif;
+  font-size: 35px;
+  color: rgba(139, 139, 143, 1);
+  margin-bottom: 25px;
+}
+.card-img {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+  padding: 30px 0px;
+}
